@@ -1,0 +1,1 @@
+\copy departments FROM 'departments.csv' CSV HEADER

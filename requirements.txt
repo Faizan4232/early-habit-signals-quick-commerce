@@ -1,0 +1,35 @@
+# Data analysis
+pandas
+numpy
+
+# Database connectivity
+sqlalchemy
+psycopg2-binary
+
+# Statistics and experimentation
+scipy
+statsmodels
+
+# Machine learning
+scikit-learn
+
+# Data visualization
+matplotlib
+seaborn
+
+# AI application
+streamlit
+ollama
+requests
+
+# SQL validation
+sqlglot
+
+# Environment configuration
+python-dotenv
+
+# Testing
+pytest
+
+# Jupyter Notebook
+ipykernel
